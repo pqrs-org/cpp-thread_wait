@@ -55,3 +55,11 @@ int main() {
   return 0;
 }
 ```
+
+## Refreshing vendored dependencies
+
+Run the following command from the repository root.
+
+```shell
+make -C vendor update
+```
